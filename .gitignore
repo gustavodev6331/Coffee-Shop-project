@@ -16,3 +16,4 @@ __pycache__/
 
 # Enviorment secrets
 .env
+.idea
